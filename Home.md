@@ -2,6 +2,3 @@ Welcome to The Floyn City Wiki! This wiki is for people in the server to track p
 
 > [!NOTE]
 > The wiki is under construction.
-
-# Trending Pages
-*None at the moment.*
