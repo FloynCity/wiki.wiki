@@ -24,3 +24,6 @@ The underground mining center is a staircase down to underground levels, with a 
 
 ## Rooftop Working Station
 The rooftop working station contains an enchantment table and a loom, and is at the rooftop of the base.
+
+# Moving
+On December 28th, the server members decided to move from The Horse Residence to The New Village. Being the nearest village to the original base, it is located between [[Mount Grenzenlos]] and [[Mount Trillia]]. [[Khun]], [[Mickey]] and [[Don]] has moved, however [[Kut]], [[Korn]] and [[Pong]] has still stayed at the old base, preparing to move at a later date. [[Project: Tunnel]] is under construction and will serve as an underground link between the two bases.
