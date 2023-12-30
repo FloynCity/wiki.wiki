@@ -1,5 +1,4 @@
 # Latest News
 
-<sub>Under Construction</sub>
-
+Under Construction
 ⠀ 
