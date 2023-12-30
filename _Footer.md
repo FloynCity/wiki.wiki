@@ -1,4 +1,4 @@
 # Latest News
 
-Under Construction
-⠀ 
+> [!NOTE]
+> We now have a new base at [[The New Village]]!
