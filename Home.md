@@ -3,5 +3,7 @@ Welcome to The Floyn City Wiki! This wiki is for people in the server to track p
 > [!NOTE]
 > We will not be accepting requests from outsiders to join the server. Only those that ALL members know on a personal level will be considered.
 
+(The wiki is under construction.)
+
 # Trending Pages
 *None at the moment.*
